@@ -1,0 +1,13 @@
+.next
+node_modules
+out
+dist
+cache
+.env.local
+contracts/out
+contracts/cache
+contracts/broadcast
+
+.DS_Store
+.ritual-build/
+*.tsbuildinfo
